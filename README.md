@@ -1,6 +1,6 @@
 Electronics Online Store Database
 
-This is a university assignment for a database course. The project is a relational database for an electronics online store, written for Oracle Database.
+The project is a relational database for an electronics online store, written for Oracle Database.
 
 About the project
 
